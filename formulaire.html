@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulaire de Signalement | SafeRoute Maroc</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="logo">
+          <div class="logo-icon-wrapper"><span class="logo-icon">🛡️</span></div>
+          <div class="logo-text">
+            <span class="logo-title">SafeRoute</span>
+            <span class="logo-subtitle">Maroc</span>
+          </div>
+        </a>
+        <div class="nav-right">
+          <a
+            href="index.html"
+            class="btn btn-sm btn-outline"
+            style="color: var(--primary); border-color: #e2e8f0"
+            >Annuler</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <header class="form-page-header">
+      <div class="container">
+        <div class="header-content" data-aos="fade-down">
+          <span class="badge-pill">Signalement Anonyme</span>
+          <h1>Formulaire Sécurisé</h1>
+          <p>
+            Vos réponses sont confidentielles. Aucun traçage n'est effectué.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <section class="form-wrapper">
+      <div class="container small-container">
+        <form class="modern-form" id="formulaireSignalement">
+          <div class="form-section" data-aos="fade-up">
+            <div class="section-title">
+              <span class="step-num">01</span>
+              <h3>Type de situation</h3>
+            </div>
+            <div class="options-grid">
+              <label class="option-card">
+                <input type="checkbox" name="situation" value="violence" />
+                <div class="card-content">
+                  <span class="opt-icon">🔴</span>
+                  <span class="opt-title">Violence</span>
+                </div>
+              </label>
+              <label class="option-card">
+                <input type="checkbox" name="situation" value="exploitation" />
+                <div class="card-content">
+                  <span class="opt-icon">🟠</span>
+                  <span class="opt-title">Exploitation</span>
+                </div>
+              </label>
+              <label class="option-card">
+                <input type="checkbox" name="situation" value="harcelement" />
+                <div class="card-content">
+                  <span class="opt-icon">🟣</span>
+                  <span class="opt-title">Harcèlement</span>
+                </div>
+              </label>
+              <label class="option-card">
+                <input
+                  type="checkbox"
+                  name="situation"
+                  value="discrimination"
+                />
+                <div class="card-content">
+                  <span class="opt-icon">🔵</span>
+                  <span class="opt-title">Discrimination</span>
+                </div>
+              </label>
+              <label class="option-card">
+                <input type="checkbox" name="situation" value="traite" />
+                <div class="card-content">
+                  <span class="opt-icon">⛓️</span>
+                  <span class="opt-title">Traite des personnes</span>
+                </div>
+              </label>
+              <label class="option-card">
+                <input type="checkbox" name="situation" value="autre" />
+                <div class="card-content">
+                  <span class="opt-icon">⚪</span>
+                  <span class="opt-title">Autre</span>
+                </div>
+              </label>
+            </div>
+            <input
+              type="text"
+              class="form-input mt-3"
+              placeholder="Si autre, précisez ici..."
+              style="margin-top: 15px"
+            />
+          </div>
+
+          <div class="form-section" data-aos="fade-up">
+            <div class="section-title">
+              <span class="step-num">02</span>
+              <h3>Lieu de l'incident</h3>
+            </div>
+            <div class="input-wrapper">
+              <label>Ville</label>
+              <input
+                type="text"
+                class="form-input"
+                placeholder="Ex: Casablanca, Tanger..."
+              />
+            </div>
+            <div class="input-wrapper">
+              <label>Quartier / Rue (si possible)</label>
+              <input
+                type="text"
+                class="form-input"
+                placeholder="Nom du quartier ou de la rue"
+              />
+            </div>
+            <div class="input-wrapper">
+              <label>Lieu précis (Optionnel)</label>
+              <input
+                type="text"
+                class="form-input"
+                placeholder="Ex: Devant la gare, dans l'usine..."
+              />
+            </div>
+          </div>
+
+          <div class="form-section" data-aos="fade-up">
+            <div class="section-title">
+              <span class="step-num">03</span>
+              <h3>Date et heure</h3>
+            </div>
+            <div class="input-group-row">
+              <div class="input-wrapper">
+                <label>Date</label>
+                <input type="date" class="form-input" />
+              </div>
+              <div class="input-wrapper">
+                <label>Heure (approx.)</label>
+                <input type="time" class="form-input" />
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section" data-aos="fade-up">
+            <div class="section-title">
+              <span class="step-num">04</span>
+              <h3>Description de la situation</h3>
+            </div>
+            <div class="input-wrapper">
+              <textarea
+                class="form-input textarea"
+                rows="6"
+                placeholder="Décrivez ce qui s'est passé en détail..."
+              ></textarea>
+            </div>
+          </div>
+
+          <div class="form-section" data-aos="fade-up">
+            <div class="section-title">
+              <span class="step-num">05</span>
+              <h3>Y a-t-il un danger immédiat ?</h3>
+            </div>
+            <div class="radio-cards-row">
+              <label class="radio-card warning">
+                <input type="radio" name="danger" value="oui" />
+                <span class="radio-content">⚠️ Oui</span>
+              </label>
+              <label class="radio-card safe">
+                <input type="radio" name="danger" value="non" />
+                <span class="radio-content">Non</span>
+              </label>
+              <label class="radio-card neutral">
+                <input type="radio" name="danger" value="sais_pas" />
+                <span class="radio-content">Je ne sais pas</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-section" data-aos="fade-up">
+            <div class="section-title">
+              <span class="step-num">06</span>
+              <h3>Besoin d'aide ou d'orientation ?</h3>
+            </div>
+            <div class="vertical-options">
+              <label class="checkbox-row">
+                <input type="checkbox" name="aide" value="infos" />
+                <span>Oui, j'ai besoin d'informations</span>
+              </label>
+              <label class="checkbox-row">
+                <input type="checkbox" name="aide" value="asso" />
+                <span
+                  >Oui, j'ai besoin d'être orienté(e) vers une association</span
+                >
+              </label>
+              <label class="checkbox-row">
+                <input type="checkbox" name="aide" value="signalement_seul" />
+                <span>Non, je veux seulement signaler</span>
+              </label>
+              <div class="input-wrapper" style="margin-top: 10px">
+                <input
+                  type="text"
+                  class="form-input"
+                  placeholder="Autre (précisez)..."
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section" data-aos="fade-up">
+            <div class="section-title">
+              <span class="step-num">07</span>
+              <h3>Langue préférée pour la réponse</h3>
+            </div>
+            <div class="pills-grid">
+              <label class="pill-option">
+                <input type="radio" name="langue" value="arabe" />
+                <span>Arabe</span>
+              </label>
+              <label class="pill-option">
+                <input type="radio" name="langue" value="francais" checked />
+                <span>Français</span>
+              </label>
+              <label class="pill-option">
+                <input type="radio" name="langue" value="anglais" />
+                <span>Anglais</span>
+              </label>
+              <label class="pill-option">
+                <input type="radio" name="langue" value="espagnol" />
+                <span>Espagnol</span>
+              </label>
+              <label class="pill-option">
+                <input type="radio" name="langue" value="autre" />
+                <span>Autre</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-section" data-aos="fade-up">
+            <div class="section-title">
+              <span class="step-num">08</span>
+              <h3>Moyen de contact (Optionnel)</h3>
+            </div>
+            <p class="section-desc">
+              Laissez vide si vous souhaitez rester 100% anonyme.
+            </p>
+            <div class="input-wrapper">
+              <input
+                type="text"
+                class="form-input"
+                placeholder="Email, Téléphone ou autre..."
+              />
+            </div>
+          </div>
+
+          <div class="form-footer-actions">
+            <button type="submit" class="btn btn-primary btn-large">
+              Envoyer le signalement
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({ duration: 800, once: true });
+
+      // Simple interaction pour la démo
+      document
+        .getElementById("formulaireSignalement")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          const btn = this.querySelector('button[type="submit"]');
+          btn.innerHTML = "Traitement en cours...";
+          setTimeout(() => {
+            alert(
+              "Votre signalement a été enregistré de manière anonyme et sécurisée."
+            );
+            btn.innerHTML = "Envoyé avec succès";
+            btn.style.background = "#22c55e";
+          }, 1500);
+        });
+    </script>
+  </body>
+</html>

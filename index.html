@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SafeRoute Maroc | Protection & Signalement</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"
+    />
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container nav-container">
+        <a href="#" class="logo">
+          <div class="logo-icon-wrapper">
+            <span class="logo-icon">🛡️</span>
+          </div>
+          <div class="logo-text">
+            <span class="logo-title">SafeRoute</span>
+            <span class="logo-subtitle">Maroc</span>
+          </div>
+        </a>
+        <div class="nav-right">
+          <ul class="nav-links">
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#zones">Zones</a></li>
+            <li><a href="#ressources">Ressources</a></li>
+          </ul>
+          <a href="formulaire.html" class="btn btn-sm btn-primary"
+            >Signalement</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-bg-pattern"></div>
+      <div class="container hero-content" data-aos="fade-up">
+        <span class="badge-pill">Sécurité & Anonymat</span>
+        <h1>
+          Protégeons ensemble les <br /><span class="text-gradient"
+            >populations vulnérables</span
+          >
+        </h1>
+        <p class="hero-subtitle">
+          Une plateforme sécurisée, indépendante et anonyme pour signaler les
+          abus et accéder aux droits fondamentaux au Maroc.
+        </p>
+        <div class="hero-actions">
+          <a href="formulaire.html" class="btn btn-primary btn-glow">
+            Signaler un incident
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="#ressources" class="btn btn-outline"> Voir les aides </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="zones" class="zones-section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <h2>Cartographie de vigilance</h2>
+          <p>
+            Visualisation en temps réel des zones nécessitant une attention
+            particulière.
+          </p>
+        </div>
+
+        <div class="content-grid">
+          <div class="map-wrapper" data-aos="fade-right">
+            <div id="map" class="custom-map"></div>
+            <div class="map-overlay-info">
+              <span>Données mises à jour</span>
+            </div>
+          </div>
+
+          <div class="info-panel" data-aos="fade-left">
+            <div class="info-card warning">
+              <div class="icon-box">🔴</div>
+              <div>
+                <h3>Zones à haut risque</h3>
+                <p>Incidents de violence signalés récemment.</p>
+              </div>
+            </div>
+
+            <div class="info-card alert">
+              <div class="icon-box">🟠</div>
+              <div>
+                <h3>Exploitation</h3>
+                <p>Zones industrielles et agricoles sous surveillance.</p>
+              </div>
+            </div>
+
+            <div class="stats-box">
+              <div class="stat-item">
+                <span class="stat-number">24/7</span>
+                <span class="stat-label">Support</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">Anonyme</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ressources" class="services-section">
+      <div class="container">
+        <div class="grid-3">
+          <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="card-icon blue">⚖️</div>
+            <h3>Vos Droits</h3>
+            <p>
+              Accédez à une base de données juridique simplifiée pour comprendre
+              vos droits au Maroc.
+            </p>
+            <a href="#" class="link-arrow">En savoir plus <span>→</span></a>
+          </div>
+
+          <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="card-icon green">🛡️</div>
+            <h3>Prévention</h3>
+            <p>
+              Guides pratiques pour éviter les situations à risque et protéger
+              vos données personnelles.
+            </p>
+            <a href="#" class="link-arrow">Consulter le guide <span>→</span></a>
+          </div>
+
+          <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="card-icon purple">📞</div>
+            <h3>Assistance</h3>
+            <p>
+              Annuaire des associations, avocats et médecins partenaires prêts à
+              intervenir.
+            </p>
+            <a href="#" class="link-arrow">Trouver de l'aide <span>→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container footer-content">
+        <div class="footer-left">
+          <div class="logo">
+            <span class="logo-title" style="color: white">SafeRoute</span>
+          </div>
+          <p>Plateforme indépendante pour la protection des droits humains.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#">Confidentialité</a>
+          <a href="#">Conditions</a>
+          <a href="#">Contact sécurisé</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 SafeRoute Maroc. Tous droits réservés.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+      // Initialisation des animations
+      AOS.init({
+        duration: 800,
+        once: true,
+        offset: 100,
+      });
+
+      // Configuration de la carte
+      const map = L.map("map", {
+        zoomControl: false, // On déplacera le zoom si besoin
+        scrollWheelZoom: false,
+      }).setView([31.7917, -7.0926], 6);
+
+      L.control.zoom({ position: "bottomright" }).addTo(map);
+
+      // Utilisation d'un fond de carte plus sobre (CartoDB Voyager)
+      L.tileLayer(
+        "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",
+        {
+          attribution:
+            '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
+          subdomains: "abcd",
+          maxZoom: 19,
+        }
+      ).addTo(map);
+
+      // Données (inchangées)
+      const zones = [
+        {
+          name: "Casablanca",
+          lat: 33.5731,
+          lng: -7.5898,
+          type: "violence",
+          desc: "Signalements fréquents",
+        },
+        {
+          name: "Fès",
+          lat: 34.0331,
+          lng: -5.0033,
+          type: "exploitation",
+          desc: "Risque modéré",
+        },
+        {
+          name: "Tanger",
+          lat: 35.7595,
+          lng: -5.8344,
+          type: "discrimination",
+          desc: "Zones portuaires",
+        },
+        {
+          name: "Marrakech",
+          lat: 31.6295,
+          lng: -8.0088,
+          type: "harcelement",
+          desc: "Centre ville",
+        },
+        {
+          name: "Agadir",
+          lat: 30.4278,
+          lng: -9.5981,
+          type: "violence",
+          desc: "Quartiers périphériques",
+        },
+        {
+          name: "Rabat",
+          lat: 34.0209,
+          lng: -6.8416,
+          type: "exploitation",
+          desc: "Secteur domestique",
+        },
+      ];
+
+      const colors = {
+        violence: "#ef4444",
+        exploitation: "#f59e0b",
+        harcelement: "#8b5cf6",
+        discrimination: "#3b82f6",
+      };
+
+      zones.forEach((zone) => {
+        const circle = L.circleMarker([zone.lat, zone.lng], {
+          radius: 10,
+          fillColor: colors[zone.type],
+          color: "white",
+          weight: 2,
+          opacity: 1,
+          fillOpacity: 0.8,
+        }).addTo(map);
+
+        circle.bindPopup(`
+          <div style="font-family: 'Plus Jakarta Sans', sans-serif;">
+            <strong style="color: #0f172a; font-size: 1.1em;">${zone.name}</strong><br/>
+            <span style="color: #64748b; font-size: 0.9em;">${zone.desc}</span>
+          </div>
+        `);
+      });
+    </script>
+  </body>
+</html>
